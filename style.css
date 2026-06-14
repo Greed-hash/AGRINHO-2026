@@ -1,0 +1,172 @@
+/* Fixa ou posiciona o menu no topo e centraliza o conteúdo */
+.menu-navegacao {
+  position: absolute; /* Ou 'fixed' para acompanhar o scroll */
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center; /* Centraliza horizontalmente */
+  background-color: #36ce07; /* Cor de fundo do menu */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Sombra opcional */
+  padding: 10px 0;
+}
+
+/* Remove estilos padrão da lista e alinha os itens */
+.menu-navegacao ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 30px; /* Espaço entre os links */
+}
+
+/* Estilização visual dos links */
+.menu-navegacao a {
+  text-decoration: none;
+  color: #585656;
+  font-weight: bold;
+  font-family: sans-serif;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+/* Mudança de cor ao passar o mouse */
+.menu-navegacao a:hover {
+  color: #ec9c23;
+}
+
+/* Espaçamento superior para o conteúdo não sumir debaixo do menu */
+.conteudo-principal {
+  margin-top: 80px; /* Ajuste esse valor dependendo da altura do seu menu */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centraliza horizontalmente os blocos */
+}
+
+/* Garante que a imagem fique bonita e não estoure o tamanho da tela */
+.banner-imagem {
+  width: 100%;
+  max-width: 1200px; /* Limita a largura máxima da imagem */
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.banner-imagem img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px; /* Deixa os cantos da imagem levemente arredondados */
+  display: block;
+}
+
+/* Formatação do texto do artigo para melhorar a leitura (Legibilidade) */
+.artigo-site {
+  max-width: 800px; /* Largura ideal para leitura de textos longos */
+  padding: 40px 20px;
+  font-family: 'Georgia', serif; /* Fonte clássica e confortável para artigos */
+  color: #222222;
+}
+
+.artigo-site h1 {
+  font-family: sans-serif;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.artigo-site .data-publicacao {
+  font-family: sans-serif;
+  font-size: 14px;
+  color: #777777;
+  margin-bottom: 30px;
+}
+
+.artigo-site h2 {
+  font-family: sans-serif;
+  font-size: 24px;
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+.artigo-site p {
+  font-size: 18px;
+  line-height: 1.8; /* Espaçamento entre as linhas do texto */
+  margin-bottom: 20px;
+}
+
+
+/* Container principal do rodapé */
+.rodape-moderno {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  padding: 40px 20px 20px 20px;
+  font-family: sans-serif;
+  margin-top: 50px; /* Afasta o rodapé do conteúdo acima */
+}
+
+/* Alinhamento das colunas */
+.rodape-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap; /* Ajusta para telas menores */
+  justify-content: space-between;
+  gap: 30px;
+}
+
+/* Estilo individual de cada coluna */
+.rodape-coluna {
+  flex: 1;
+  min-width: 200px; /* Garante que as colunas não fiquem esmagadas */
+}
+
+.rodape-coluna h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #ec9c23; /* Cor de destaque */
+}
+
+.rodape-coluna p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #cccccc;
+}
+
+/* Listas de links do rodapé */
+.rodape-coluna ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.rodape-coluna ul li {
+  margin-bottom: 10px;
+}
+
+.rodape-coluna a {
+  color: #cccccc;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.rodape-coluna a:hover {
+  color: #ffffff; /* Destaca ao passar o mouse */
+}
+
+/* Organização dos links de redes sociais */
+.redes-sociais a {
+  display: inline-block;
+  margin-right: 15px;
+}
+
+/* Linha inferior de copyright */
+.rodape-inferior {
+  border-top: 1px solid #333333;
+  margin-top: 30px;
+  padding-top: 20px;
+  text-align: center;
+  font-size: 12px;
+  color: #777777;
+}
+html {
+    scroll-behavior: smooth;
+}
